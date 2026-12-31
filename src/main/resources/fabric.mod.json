@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "customfx",
+  "version": "1.0.0",
+  "name": "CustomFX",
+  "description": "Eigene Mace-Effekte, Crystal- und Totem-Designs mit Menue.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.customfx.CustomFX"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
